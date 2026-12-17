@@ -1,0 +1,12 @@
+# Build output: regenerate with `python3 tools/build.py`
+dist/
+
+# Hosting account details for the deploy target (kept out of the public repo)
+.hostinger/
+
+# Local screenshots and caches
+preview-*.png
+__pycache__/
+*.pyc
+.DS_Store
+*.zip

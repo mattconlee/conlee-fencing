@@ -1,0 +1,338 @@
+{
+"backyard-privacy": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"black-chain-link": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.5627
+},
+"black-stained-wood": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"cattle-fence": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6669
+},
+"cedar-pickets": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.25
+},
+"cedar-yard": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.25
+},
+"cedar-yard-weathered": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.25
+},
+"chain-link-padlock": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.7608
+},
+"clay-court": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.4704
+},
+"concrete-footing": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.3335
+},
+"construction-sign": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6692
+},
+"crew-drill": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6669
+},
+"crew-team": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"dallas-day": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.5627
+},
+"dallas-night": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.5
+},
+"dallas-street": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.7782
+},
+"dallas-sunset": {
+"w": [
+800,
+1280,
+2400
+],
+"ratio": 0.6623
+},
+"drill-closeup": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.5
+},
+"estate-iron-gate": {
+"w": [
+800,
+1280,
+2400
+],
+"ratio": 0.6665
+},
+"gate-shadows": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 1.0
+},
+"horizontal-boards": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"horizontal-cedar-gate": {
+"w": [
+800,
+1280,
+2400
+],
+"ratio": 0.5558
+},
+"horizontal-cedar-gate-weathered": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.5558
+},
+"iron-brick": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.5
+},
+"mesh-barbed": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"modern-entry": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"ornamental-finials": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.75
+},
+"ornamental-steel-row": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.5
+},
+"pool-backyard": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6669
+},
+"pool-modern-2": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6673
+},
+"pool-modern": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6673
+},
+"pool-portrait": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.4981
+},
+"ranch-gate": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.5627
+},
+"razor-wall": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"security-razor": {
+"w": [
+800,
+1280,
+2400
+],
+"ratio": 0.6669
+},
+"sliding-gate": {
+"w": [
+800,
+1280,
+2400
+],
+"ratio": 0.75
+},
+"sports-courts": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"tennis-court": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.9177
+},
+"weathered-pickets": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"white-fence-farmhouse": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+},
+"white-picket-brick": {
+"w": [
+480,
+720,
+1100
+],
+"ratio": 1.25
+},
+"white-picket-house": {
+"w": [
+560,
+960,
+1600
+],
+"ratio": 0.6665
+}
+}
